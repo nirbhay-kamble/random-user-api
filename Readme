@@ -1,0 +1,14 @@
+# Random User Generator
+
+A mini web app that fetches random user data using a public API.
+
+## Features
+- Fetches data using JavaScript Fetch API
+- Displays user image, name, and email
+- Refresh button to load new user
+
+## Tech
+HTML, CSS, JavaScript
+
+## Author
+Nirbhay Kamble
